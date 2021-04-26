@@ -14,6 +14,7 @@
 | description       | varchar    | not null              |
 | date              | datetime   | not null              |
 | location   | varchar    | not null      |
+| photo             | varchar    |  
 | userId              | integer   | not null, foreign key |
 | categoriesId              | integer   | not null, foreign key |
 
