@@ -1,1 +1,1 @@
-Welcome to the ezvent wiki!
+Welcome to the Ezvent wiki!
