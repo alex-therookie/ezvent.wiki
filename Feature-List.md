@@ -24,10 +24,10 @@ registering)
 
 * All users will be able to browse events based on categories
 
-### 5. Liked Events
+### 5. Favorite Events
 
-* Logged in users will be able to like an event and save it to a list of liked events
-* Logged in users will be able to view a list of liked events in the liked events page
+* Logged in users will be able to favorite an event and save it to a list of favorite events
+* Logged in users will be able to view a list of favorite events in the favorite events page
 
 ### [Bonus] Google Maps integration
 
